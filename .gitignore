@@ -1,0 +1,10 @@
+.DS_STORE
+
+*/build/
+*/_build/
+**/obj_dir/
+*.exe
+*.bc
+
+**/day01.txt
+**/day02.txt

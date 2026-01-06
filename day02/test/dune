@@ -1,0 +1,8 @@
+(library
+ (name day02_test)
+ (libraries core hardcaml day02 hardcaml_test_harness
+   hardcaml_waveterm re expect_test_helpers_core)
+ (preprocess
+  (pps ppx_hardcaml ppx_jane))
+ (inline_tests
+  (deps day02.txt)))
